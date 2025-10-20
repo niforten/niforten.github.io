@@ -1,4 +1,3 @@
-# niforten.github.io
 # Duncan Lewis
 # niforten@gmail.com | 360-692-6485 | www.linkedin.com/in/duncan-lewis-cs-byu
 #
